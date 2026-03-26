@@ -12,4 +12,7 @@ print(my_dict['Apellido'])
 print(my_dict.keys())  
 
 #Value   imprime todos  los valores
-print(my_dict.values())  
+print(mict.values())  
+
+print (my_dict)
+
