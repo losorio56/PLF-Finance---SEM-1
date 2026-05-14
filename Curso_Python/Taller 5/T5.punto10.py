@@ -20,4 +20,4 @@ for n in range(1, m + 1):
         print(f"Prime #{primeCount}: {n}")
 
 print(f"The sum of primes from 1 to {m} is: {total}")
-print(f"The number of primes from 1 to {m} is: {primeCount}")
+print(f"The number of primes from 1 to {m} is: {primeCount}")ss

@@ -1,0 +1,9 @@
+REPORTE FINANCIERO
+-----------------
+Ingresos: $734.087
+Gastos: $1.227.194
+Balance: $-493.107
+
+
+Dia con mas gasto: 2024-01-19
+Categoria con mas gasto: Travel

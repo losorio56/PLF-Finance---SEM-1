@@ -25,3 +25,4 @@ print(mi_first_string.find('r')) #SE ENCARGA DE ENCONTRAR LA POSICION DE CARACTE
 print(mi_first_string.count('o'))#SE ENCARGA DE CONTAR CUANTOS CARACTERES ESPECIFICOS HAY
 #EN ESTE CASO HAY 3 O
 print(mi_first_string.upper().isupper())#SE ENCARGA DE VERIFICAR SI UPPER ES UPPER POR ESO DA TRUE
+
