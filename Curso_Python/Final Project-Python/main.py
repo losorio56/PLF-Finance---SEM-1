@@ -56,7 +56,6 @@ for t in transacciones:
 
             gastos_por_categoria[t.categoria] += t.monto
 
-
 # DIA CON MAS GASTO
 gastos_por_dia = {}
 
