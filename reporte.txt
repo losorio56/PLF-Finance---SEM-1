@@ -1,0 +1,17 @@
+REPORTE FINANCIERO
+-----------------
+Ingresos: $25.952
+Gastos: $28.715
+Balance: $-2.763
+
+ALERTAS:
+- Estas gastando mas de lo que ganas
+
+Dia con mas gasto: 2023-01-19
+Categoria con mas gasto: Food & Drink
+
+Meta de ahorro: $5.190
+Ahorro actual: $-2.763
+
+Consejos:
+- Intenta ahorrar mas dinero
